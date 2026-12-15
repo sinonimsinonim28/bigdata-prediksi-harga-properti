@@ -1,0 +1,2 @@
+Model,RMSE,MAE,MSE,R2,"Waktu training (s, rata-rata)",SD,Waktu inferensi test (s)
+LinearRegression (baseline),924458.0077,345789.5339,854622608001.0587,0.258,28.5,3.38,7.27

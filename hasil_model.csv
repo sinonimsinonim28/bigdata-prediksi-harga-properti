@@ -1,0 +1,5 @@
+Model,RMSE,MAE,MSE,R2,RMSE_val,Train_s_mean,Train_s_sd,Infer_s_mean,Infer_s_sd,Tuning_s,Hyperparameter
+LinearRegression,924458.0042,345789.4636,854622601439.454,0.258,1002423.9584,1.96,0.09,0.33,0.04,16.7,"{""regParam"": 0.1, ""elasticNetParam"": 0.5}"
+DecisionTree,821154.6486,259093.1341,674294956953.5597,0.4146,900952.6718,15.76,0.49,0.12,0.01,31.7,"{""maxDepth"": 15, ""minInstancesPerNode"": 20}"
+RandomForest,828042.9589,276006.8434,685655141722.3641,0.4047,914408.802,152.81,1.39,0.32,0.03,114.3,"{""numTrees"": 40, ""maxDepth"": 10}"
+GBT,842114.1504,274482.7547,709156242273.0464,0.3843,930296.6863,133.47,1.29,0.13,0.05,147.1,"{""maxIter"": 40, ""maxDepth"": 4}"
